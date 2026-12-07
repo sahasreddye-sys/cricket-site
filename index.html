@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cricket speed test</title>
+    <link
+      rel="stylesheet"
+      href="https://pyscript.net/releases/2026.7.3/core.css"
+    />
+    <script
+      type="module"
+      src="https://pyscript.net/releases/2026.7.3/core.js"
+    ></script>
+  </head>
+  <body>
+    <h1>Speed test</h1>
+
+    <input type="file" id="video-file" accept="video/*" />
+    <video id="player" controls width="360"></video>
+
+    <p>
+      <label>Release frame <input type="number" id="release" /></label>
+    </p>
+    <p>
+      <label>Arrival frame <input type="number" id="arrival" /></label>
+    </p>
+    <p>
+      <label
+        >Frames per second <input type="number" id="fps" value="60"
+      /></label>
+    </p>
+    <p>
+      <label
+        >Distance (m) <input type="number" id="distance" value="17.68"
+      /></label>
+    </p>
+
+    <button id="calculate" disabled>Calculate</button>
+    <p id="result">Loading Python...</p>
+
+    <script type="py" src="main.py"></script>
+  </body>
+</html>
